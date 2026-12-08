@@ -1,7 +1,8 @@
 [
     {
 	"package":"saywhere",
-        "url":"https://codeberg.org/browlingson/saywhere-r/saywhere"
+        "url":"https://codeberg.org/browlingson/saywhere-r",
+	"subdir": "saywhere"
     },
     {
         "package":"dbat",
